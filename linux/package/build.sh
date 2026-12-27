@@ -23,7 +23,7 @@ cat > "$gen/changelog.yml" <<CHANGELOG
     distributions: [unstable]
   changes:
     - note: "M-Flasher $version, see its release notes:"
-    - note: "https://github.com/jvitkauskas/m-flasher/releases/tag/v$version"
+    - note: "https://github.com/tidelands/m-flasher/releases/tag/v$version"
 CHANGELOG
 gzip -9n -c linux/package/m-flasher.1 > "$gen/m-flasher.1.gz"
 # the metainfo, with this release

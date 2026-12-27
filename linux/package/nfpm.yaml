@@ -11,7 +11,7 @@ section: utils
 priority: optional
 maintainer: Julius Vitkauskas <zadintuvas@gmail.com>
 vendor: Julius Vitkauskas
-homepage: https://github.com/jvitkauskas/m-flasher
+homepage: https://github.com/tidelands/m-flasher
 license: MIT AND OFL-1.1
 description: |-
   Firmware backup and flasher for M-VAVE FM-1 and SMK-37 synthesizers

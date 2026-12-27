@@ -29,7 +29,7 @@ fn main() {
         .set("LegalCopyright", "Copyright (c) 2026 Julius Vitkauskas, MIT License")
         .set("OriginalFilename", "M-Flasher.exe")
         .set("InternalName", "m-flasher")
-        .set("Comments", "https://github.com/jvitkauskas/m-flasher");
+        .set("Comments", "https://github.com/tidelands/m-flasher");
     if let Err(e) = res.compile() {
         // the release builds (MSVC) need both; a cross-build without a resource
         // compiler (windres) gets the manifest alone
