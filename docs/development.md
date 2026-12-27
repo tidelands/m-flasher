@@ -4,7 +4,7 @@ The JieLi AC791N's mask ROM has a USB download mode (UBOOT1.00): the chip
 shows up as a USB mass-storage device that takes vendor SCSI commands to
 write its RAM and jump into it. M-Flasher writes a flash loader into RAM and
 starts it; the loader then reads, erases and writes the SPI flash. The loader
-comes from [m-bootloader](https://github.com/jvitkauskas/m-bootloader), which
+comes from [m-bootloader](https://github.com/tidelands/m-bootloader), which
 also specifies its commands. If another tool's loader is already running,
 M-Flasher asks for the unit to be switched off and on. The protocol follows
 [jl-uboot-tool](https://github.com/kagaimiq/jl-uboot-tool) by kagaimiq.
@@ -58,7 +58,7 @@ flash loader, the m-bootloader builds and the fonts are all inside it.
 | `src/ui.rs` | the window: the panel and the flash map |
 | `src/wordmark.rs` | the striped "M-FLASHER" lettering |
 | `src/cli.rs` | the command line, including `run-ram` |
-| `data/` | the bundled flash loader and m-bootloader builds, from its [releases](https://github.com/jvitkauskas/m-bootloader/releases) ([NOTICE](../data/NOTICE.md)) |
+| `data/` | the bundled flash loader and m-bootloader builds, from its [releases](https://github.com/tidelands/m-bootloader/releases) ([NOTICE](../data/NOTICE.md)) |
 | `assets/` | fonts and the window icon ([README](../assets/README.md)) |
 | `linux/`, `windows/`, `macos/` | each system's package: icons, instructions, the udev rule, the disk image |
 | `linux/package/` | the `.deb` and `.rpm`: nFPM's configuration, the launcher, AppStream metadata, the man page |
@@ -103,10 +103,10 @@ FM-1s sold from late 2026 have a UCUN UC25HQ80 flash (`0xB36014`) in place of th
 Puya P25Q80H (`0x856014`). Owners report backups and restores with M-Flasher on
 it, and many report m-bootloader working on it, so M-Flasher no longer warns about
 it. Early on, one unit did not start after m-bootloader 1.1 or 1.2 was installed,
-and why is not known ([#13](https://github.com/jvitkauskas/m-flasher/issues/13)).
+and why is not known ([#13](https://github.com/tidelands/m-flasher/issues/13)).
 Some SMK-37 Elites sold from late 2026 have it too, in place of the `0xEB6014` flash:
 an owner reports m-bootloader and a firmware that saves to flash working on it
-([#73](https://github.com/jvitkauskas/m-flasher/issues/73)). As both models have
+([#73](https://github.com/tidelands/m-flasher/issues/73)). As both models have
 it, the chip no longer tells them apart: it fits either, and confirms only an
 FM-1's firmware layout, as the FM-1 has no factory marker of its own.
 

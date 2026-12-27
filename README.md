@@ -10,7 +10,7 @@
 Back up, restore and reinstall the firmware of an **M-VAVE FM-1** (or its
 rebranded twin, the **Fame MiniFM**) or **SMK-37 Pro / Elite** over USB, and
 install
-[m-bootloader](https://github.com/jvitkauskas/m-bootloader). It talks to
+[m-bootloader](https://github.com/tidelands/m-bootloader). It talks to
 the chip's built-in USB download mode, so it also works when the firmware on
 the unit is broken. For Windows, macOS and Linux.
 
@@ -49,7 +49,7 @@ the unit is broken. For Windows, macOS and Linux.
 
 A unit with the stock bootloader and stock firmware cannot enter download mode
 from its keys, but **DOWNLOAD MODE** works on it. Installing
-[m-bootloader](https://github.com/jvitkauskas/m-bootloader) adds the keys and
+[m-bootloader](https://github.com/tidelands/m-bootloader) adds the keys and
 a recovery menu for when the firmware does not start.
 
 ## More

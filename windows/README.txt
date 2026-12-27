@@ -45,7 +45,7 @@ released, which usually takes a few days to reach Defender. Until then:
 - The safest: wait a day or two, update Defender (Windows Update) and
   download the zip again.
 - Or, if the zip came from
-  https://github.com/jvitkauskas/m-flasher/releases, open Windows
+  https://github.com/tidelands/m-flasher/releases, open Windows
   Security > Virus & threat protection > Protection history and pick the
   M-Flasher entry:
   - "Threat quarantined": Actions > Restore. Defender finds it again: in
@@ -58,4 +58,4 @@ Please tell us the name Defender gave the threat (for example
 M-Flasher is free. To support it:
 https://ko-fi.com/jvitkauskas or https://github.com/sponsors/jvitkauskas
 
-More: https://github.com/jvitkauskas/m-flasher
+More: https://github.com/tidelands/m-flasher

@@ -4,7 +4,7 @@
 //! RAM and starts it; the loader then answers the flash commands, plus an
 //! on-chip CRC32, the flash's unique ID and the unit's display. The loader
 //! (data/mflr-loader-a/b.bin) is built by m-bootloader
-//! (https://github.com/jvitkauskas/m-bootloader, MIT).
+//! (https://github.com/tidelands/m-bootloader, MIT).
 //! Commands are 16-byte CDBs: a 16-bit opcode, big-endian arguments, padded
 //! with 0xFF. Protocol after jl-uboot-tool (MIT, (c) 2023 Andrey Grigoryev).
 

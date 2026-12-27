@@ -24,4 +24,4 @@ restore, firmware, bootloader (./m-flasher --help).
 
 m-flasher.png is the icon, for a launcher of your own.
 
-More: https://github.com/jvitkauskas/m-flasher
+More: https://github.com/tidelands/m-flasher
